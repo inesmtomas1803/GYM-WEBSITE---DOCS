@@ -1,0 +1,4 @@
+sql/gym.db
+sql/gym.db-*
+sql/gym_backup.db
+sql/gym_backup.db-*
